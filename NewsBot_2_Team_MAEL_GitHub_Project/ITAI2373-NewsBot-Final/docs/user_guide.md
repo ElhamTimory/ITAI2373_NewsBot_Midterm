@@ -3,7 +3,7 @@
 The main notebook shows classification, topics, sentiment, entity lists,
 summaries, multilingual demonstrations, search, conversation, and visualizations.
 
-The standalone command-line program accepts the BBC dataset path and a text
+The standalone command line program accepts the BBC dataset path and a text
 question. Try `positive tech news`, `negative business news`, or `more` after a
 search. `summarize the first one` refers to the most recently shown results.
 
